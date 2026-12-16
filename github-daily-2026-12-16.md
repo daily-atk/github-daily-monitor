@@ -6,15 +6,15 @@
 | 排名 | 项目 | 领域 | 上手难度 | 星标 | 推荐分 |
 |:---:|---|:---:|:---:|---:|---:|
 | 1 | [vinomv705-max/sage-intacct-utility](https://github.com/vinomv705-max/sage-intacct-utility) | 💰 财务 | 🟡 中（需简单配置） | ⭐ 223 | 80.6 |
-| 2 | [danielbrendel/hortusfox-web](https://github.com/danielbrendel/hortusfox-web) | 🏠 生活 | 🟡 中（需简单配置） | ⭐ 1,709 | 76.9 |
+| 2 | [danielbrendel/hortusfox-web](https://github.com/danielbrendel/hortusfox-web) | 🏠 生活 | 🟡 中（需简单配置） | ⭐ 1,710 | 76.9 |
 | 3 | [cpamp-hq/cpamp](https://github.com/cpamp-hq/cpamp) | 💪 健康 | 🟡 中（需简单配置） | ⭐ 4,155 | 76.1 |
 | 4 | [isaacsa51/Minus](https://github.com/isaacsa51/Minus) | 💰 财务 | 🟢 低（开箱即用） | ⭐ 347 | 75.8 |
-| 5 | [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) | 💪 健康 | 🟡 中（需简单配置） | ⭐ 2,247 | 74.8 |
-| 6 | [Budibase/budibase](https://github.com/Budibase/budibase) | ⚡ 效率 | 🟡 中（需简单配置） | ⭐ 28,472 | 73.9 |
+| 5 | [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) | 💪 健康 | 🟡 中（需简单配置） | ⭐ 2,250 | 74.8 |
+| 6 | [Budibase/budibase](https://github.com/Budibase/budibase) | ⚡ 效率 | 🟡 中（需简单配置） | ⭐ 28,476 | 73.9 |
 | 7 | [omehetre2003-bit/stablecoin-payment-gateway](https://github.com/omehetre2003-bit/stablecoin-payment-gateway) | 💰 财务 | 🟡 中（需简单配置） | ⭐ 112 | 66.2 |
-| 8 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | ⚡ 效率 | 🟡 中（需简单配置） | ⭐ 26,127 | 62.9 |
-| 9 | [vandanayuan07/radiant-dicom-viewer](https://github.com/vandanayuan07/radiant-dicom-viewer) | 📚 学习 | 🟡 中（需简单配置） | ⭐ 119 | 62.2 |
-| 10 | [getmaxun/maxun](https://github.com/getmaxun/maxun) | ⚡ 效率 | 🟡 中（需简单配置） | ⭐ 18,653 | 61.3 |
+| 8 | [vandanayuan07/radiant-dicom-viewer](https://github.com/vandanayuan07/radiant-dicom-viewer) | 📚 学习 | 🟡 中（需简单配置） | ⭐ 155 | 64.2 |
+| 9 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | ⚡ 效率 | 🟡 中（需简单配置） | ⭐ 26,141 | 62.9 |
+| 10 | [getmaxun/maxun](https://github.com/getmaxun/maxun) | ⚡ 效率 | 🟡 中（需简单配置） | ⭐ 18,659 | 61.3 |
 
 ---
 
@@ -38,7 +38,7 @@
 - 🎯 上手难度：🟡 中（需简单配置）
 - 📦 平台：自托管 ｜ 🕒 最近更新：2026-12-15 ｜ 📄 许可证：MIT
 - ⚠️ 注意事项：近期仍在活跃更新；建议先读 README 和最新 Issue
-- 📊 数据：⭐ 1,709 ｜ 🍴 104 ｜ 语言 PHP ｜ 推荐分 76.9
+- 📊 数据：⭐ 1,710 ｜ 🍴 104 ｜ 语言 PHP ｜ 推荐分 76.9
 
 ## 3. [cpamp](https://github.com/cpamp-hq/cpamp) — 💪 健康
 
@@ -69,9 +69,9 @@
 - 👥 适合人群：愿意自己搭服务的技术折腾者；关注健康习惯的人
 - 💡 实用价值：把运动、睡眠或习惯记录下来，看到趋势更容易坚持。主要围绕「fitness、health」。
 - 🎯 上手难度：🟡 中（需简单配置）
-- 📦 平台：自托管 ｜ 🕒 最近更新：2026-12-15 ｜ 📄 许可证：AGPL-3.0
+- 📦 平台：自托管 ｜ 🕒 最近更新：2026-12-16 ｜ 📄 许可证：AGPL-3.0
 - ⚠️ 注意事项：近期仍在活跃更新；建议先读 README 和最新 Issue
-- 📊 数据：⭐ 2,247 ｜ 🍴 153 ｜ 语言 PHP ｜ 推荐分 74.8
+- 📊 数据：⭐ 2,250 ｜ 🍴 153 ｜ 语言 PHP ｜ 推荐分 74.8
 
 ## 6. [budibase](https://github.com/Budibase/budibase) — ⚡ 效率
 
@@ -80,9 +80,9 @@
 - 👥 适合人群：被任务、时间与注意力困扰，想要更自律的人
 - 💡 实用价值：把待办、专注计时和复盘放在一起，减少来回切换。主要围绕「ai-agents、ai-agents-automation」。
 - 🎯 上手难度：🟡 中（需简单配置）
-- 📦 平台：— ｜ 🕒 最近更新：2026-12-15 ｜ 📄 许可证：未标注
+- 📦 平台：— ｜ 🕒 最近更新：2026-12-16 ｜ 📄 许可证：未标注
 - ⚠️ 注意事项：近期仍在活跃更新；未标注开源许可证，商用前请自行确认；建议先读 README 和最新 Issue
-- 📊 数据：⭐ 28,472 ｜ 🍴 2,241 ｜ 语言 TypeScript ｜ 推荐分 73.9
+- 📊 数据：⭐ 28,476 ｜ 🍴 2,241 ｜ 语言 TypeScript ｜ 推荐分 73.9
 
 ## 7. [stablecoin-payment-gateway](https://github.com/omehetre2003-bit/stablecoin-payment-gateway) — 💰 财务
 
@@ -95,18 +95,7 @@
 - ⚠️ 注意事项：近期仍在活跃更新；未标注开源许可证，商用前请自行确认；建议先读 README 和最新 Issue
 - 📊 数据：⭐ 112 ｜ 🍴 0 ｜ 语言 HTML ｜ 推荐分 66.2
 
-## 8. [activepieces](https://github.com/activepieces/activepieces) — ⚡ 效率
-
-- 🔗 链接：https://github.com/activepieces/activepieces ｜ 官网：https://www.activepieces.com
-- 🛠️ 主要功能：AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI…
-- 👥 适合人群：愿意自己搭服务的技术折腾者
-- 💡 实用价值：把待办、专注计时和复盘放在一起，减少来回切换。主要围绕「ai-agent、ai-agent-tools」。
-- 🎯 上手难度：🟡 中（需简单配置）
-- 📦 平台：— ｜ 🕒 最近更新：2026-12-16 ｜ 📄 许可证：未标注
-- ⚠️ 注意事项：近期仍在活跃更新；未标注开源许可证，商用前请自行确认；建议先读 README 和最新 Issue
-- 📊 数据：⭐ 26,127 ｜ 🍴 4,684 ｜ 语言 TypeScript ｜ 推荐分 62.9
-
-## 9. [radiant-dicom-viewer](https://github.com/vandanayuan07/radiant-dicom-viewer) — 📚 学习
+## 8. [radiant-dicom-viewer](https://github.com/vandanayuan07/radiant-dicom-viewer) — 📚 学习
 
 - 🔗 链接：https://github.com/vandanayuan07/radiant-dicom-viewer ｜ 官网：https://vandanayuan07.github.io/radiant-dicom-viewer/
 - 🛠️ 主要功能：Radiant Dicom Viewer is built for radiologists and clinical teams reviewing medical imaging on Windows…
@@ -115,7 +104,18 @@
 - 🎯 上手难度：🟡 中（需简单配置）
 - 📦 平台：电脑 ｜ 🕒 最近更新：2026-12-13 ｜ 📄 许可证：未标注
 - ⚠️ 注意事项：近期仍在活跃更新；未标注开源许可证，商用前请自行确认；建议先读 README 和最新 Issue
-- 📊 数据：⭐ 119 ｜ 🍴 0 ｜ 语言 Rust ｜ 推荐分 62.2
+- 📊 数据：⭐ 155 ｜ 🍴 0 ｜ 语言 Rust ｜ 推荐分 64.2
+
+## 9. [activepieces](https://github.com/activepieces/activepieces) — ⚡ 效率
+
+- 🔗 链接：https://github.com/activepieces/activepieces ｜ 官网：https://www.activepieces.com
+- 🛠️ 主要功能：AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI…
+- 👥 适合人群：愿意自己搭服务的技术折腾者
+- 💡 实用价值：把待办、专注计时和复盘放在一起，减少来回切换。主要围绕「ai-agent、ai-agent-tools」。
+- 🎯 上手难度：🟡 中（需简单配置）
+- 📦 平台：— ｜ 🕒 最近更新：2026-12-16 ｜ 📄 许可证：未标注
+- ⚠️ 注意事项：近期仍在活跃更新；未标注开源许可证，商用前请自行确认；建议先读 README 和最新 Issue
+- 📊 数据：⭐ 26,141 ｜ 🍴 4,690 ｜ 语言 TypeScript ｜ 推荐分 62.9
 
 ## 10. [maxun](https://github.com/getmaxun/maxun) — ⚡ 效率
 
@@ -126,7 +126,7 @@
 - 🎯 上手难度：🟡 中（需简单配置）
 - 📦 平台：网页 · 自托管 ｜ 🕒 最近更新：2026-12-14 ｜ 📄 许可证：AGPL-3.0
 - ⚠️ 注意事项：近期仍在活跃更新；建议先读 README 和最新 Issue
-- 📊 数据：⭐ 18,653 ｜ 🍴 1,616 ｜ 语言 TypeScript ｜ 推荐分 61.3
+- 📊 数据：⭐ 18,659 ｜ 🍴 1,617 ｜ 语言 TypeScript ｜ 推荐分 61.3
 
 ---
 
