@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 程序员热度榜 · 2027-01-01</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--ink:#e6edf3;--mut:#8b949e;--line:#30363d;--brand:#58a6ff;--hot:#f85149}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:32px 18px 60px}
+header{text-align:center;padding:18px 0 26px}
+h1{font-size:27px;margin:0 0 8px} .sub{color:var(--mut);font-size:14px}
+.summary{background:#161b22;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0 26px;color:#c9d1d9;font-size:14px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:13px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#1c2128;color:var(--mut);font-weight:600} td.hot{color:var(--hot);font-weight:700}
+a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:18px 0}
+.card-top{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.rank{background:#30363d;color:#fff;border-radius:8px;padding:2px 9px;font-weight:700;font-size:13px}
+.cat{background:#1f2b3d;color:#79c0ff;border-radius:20px;padding:2px 11px;font-size:12px}
+.growth{margin-left:auto;color:var(--hot);font-size:13px;font-weight:700}
+.card h2{font-size:19px;margin:0 0 2px} .repo{color:var(--mut);font-size:12px;margin-bottom:12px}
+.features{margin:0 0 14px;color:#c9d1d9}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.cell{background:#0d1117;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px}
+.cell.full{grid-column:1/-1} .k{display:block;color:var(--mut);font-size:12px;margin-bottom:3px} .v{color:#e6edf3} .v.big{font-size:17px;font-weight:700}
+.tags{margin:6px 0 12px} .tag{display:inline-block;background:#21262d;color:#8b949e;border-radius:6px;padding:1px 8px;font-size:11px;margin:0 5px 5px 0}
+.foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-size:13px}
+.metrics{display:flex;gap:14px;color:var(--mut)} .links{display:flex;gap:14px}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:36px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.foot{flex-direction:column;gap:10px}}
+</style></head><body><div class="wrap">
+<header><h1>🔥 GitHub 程序员热度榜</h1><div class="sub">2027-01-01 · 按真实 今日新增 star 增长排序</div></header>
+<div class="summary">数据源 GitHub Trending + 近期新建高星项目，收录开发者社区今日真正关注的项目。<br>热度来自真实 star 增长，非人工精选；技术选型请以项目页面为准。</div>
+<table><thead><tr><th>#</th><th>项目</th><th>方向</th><th>今日新增 star</th><th>热度分</th></tr></thead><tbody><tr><td>1</td><td><a href='#1'>nv-uefi-unlocker</a></td><td>🔥 Trending</td><td class='hot'>+1,568</td><td>86.5</td></tr><tr><td>2</td><td><a href='#2'>maigret</a></td><td>🔥 Trending</td><td class='hot'>+683</td><td>94.0</td></tr><tr><td>3</td><td><a href='#3'>shannon</a></td><td>🔥 Trending</td><td class='hot'>+450</td><td>94.0</td></tr><tr><td>4</td><td><a href='#4'>react-bits</a></td><td>🔥 Trending</td><td class='hot'>+374</td><td>84.0</td></tr><tr><td>5</td><td><a href='#5'>MiniCPM-o</a></td><td>🔥 Trending</td><td class='hot'>+365</td><td>82.0</td></tr><tr><td>6</td><td><a href='#6'>hatchet</a></td><td>🔥 Trending</td><td class='hot'>+313</td><td>93.5</td></tr><tr><td>7</td><td><a href='#7'>unsloth</a></td><td>🔥 Trending</td><td class='hot'>+244</td><td>93.2</td></tr><tr><td>8</td><td><a href='#8'>speech-to-speech</a></td><td>🔥 Trending</td><td class='hot'>+225</td><td>84.7</td></tr><tr><td>9</td><td><a href='#9'>ladybird</a></td><td>🔥 Trending</td><td class='hot'>+168</td><td>82.2</td></tr><tr><td>10</td><td><a href='#10'>osv-scanner</a></td><td>🔥 Trending</td><td class='hot'>+160</td><td>86.0</td></tr><tr><td>11</td><td><a href='#11'>motty</a></td><td>🔥 Trending</td><td class='hot'>+160</td><td>85.5</td></tr><tr><td>12</td><td><a href='#12'>SkillEvaluator</a></td><td>🔥 Trending</td><td class='hot'>+153</td><td>89.3</td></tr><tr><td>13</td><td><a href='#13'>llmfit</a></td><td>🔥 Trending</td><td class='hot'>+37</td><td>75.5</td></tr><tr><td>14</td><td><a href='#14'>google-genkit</a></td><td>🤖 AI/LLM</td><td class='hot'>+0</td><td>62.0</td></tr><tr><td>15</td><td><a href='#15'>llamaindex</a></td><td>🤖 AI/LLM</td><td class='hot'>+0</td><td>60.0</td></tr></tbody></table>
+
+        <article class="card" id="1">
+          <div class="card-top">
+            <span class="rank">#1</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +1,568 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank" rel="noopener">nv-uefi-unlocker</a></h2>
+          <div class="repo">physicsdolphin/nv-uefi-unlocker</div>
+          <p class="features">UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber…</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">9,208</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">624</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Rust</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">GPL-2.0</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">ad10x</span><span class="tag">ada</span><span class="tag">ampere</span><span class="tag">ga10x</span><span class="tag">gpc</span><span class="tag">gpu-unlock</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 86.5</span><span>⭐ 9,208</span></div>
+            <div class="links"><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="2">
+          <div class="card-top">
+            <span class="rank">#2</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +683 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/soxoj/maigret" target="_blank" rel="noopener">maigret</a></h2>
+          <div class="repo">soxoj/maigret</div>
+          <p class="features">🕵️‍♂️ Collect a dossier on a person by username from 30K websites</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">43,565</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">3,621</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Python</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">MIT</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">cli</span><span class="tag">cybersecurity</span><span class="tag">identification</span><span class="tag">information-gathering</span><span class="tag">infosec</span><span class="tag">investigation</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 94.0</span><span>⭐ 43,565</span></div>
+            <div class="links"><a href="https://github.com/soxoj/maigret" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://maigret.app/gh" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="3">
+          <div class="card-top">
+            <span class="rank">#3</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +450 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener">shannon</a></h2>
+          <div class="repo">KeygraphHQ/shannon</div>
+          <p class="features">Shannon is an AI pentester for web applications and APIs.</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">56,339</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">6,646</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">TypeScript</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">AGPL-3.0</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2026-12-30</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">ai-penetration-testing</span><span class="tag">ai-security</span><span class="tag">api-security</span><span class="tag">appsec</span><span class="tag">ci-cd</span><span class="tag">cybersecurity</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 94.0</span><span>⭐ 56,339</span></div>
+            <div class="links"><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://keygraph.io/" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="4">
+          <div class="card-top">
+            <span class="rank">#4</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +374 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/DavidHDev/react-bits" target="_blank" rel="noopener">react-bits</a></h2>
+          <div class="repo">DavidHDev/react-bits</div>
+          <p class="features">The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products…</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">56,470</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">2,950</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">JavaScript</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">未标注</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">3d</span><span class="tag">animations</span><span class="tag">component-library</span><span class="tag">components</span><span class="tag">components-library</span><span class="tag">components-react</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；未标注开源许可证，商用/二次分发前请确认授权；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 84.0</span><span>⭐ 56,470</span></div>
+            <div class="links"><a href="https://github.com/DavidHDev/react-bits" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://reactbits.dev" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="5">
+          <div class="card-top">
+            <span class="rank">#5</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +365 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank" rel="noopener">MiniCPM-o</a></h2>
+          <div class="repo">OpenBMB/MiniCPM-o</div>
+          <p class="features">See, listen, and speak while thinking and acting.</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">28,296</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">2,225</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Python</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">Apache-2.0</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2026-12-31</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">minicpm</span><span class="tag">minicpm-o</span><span class="tag">minicpm-v</span><span class="tag">multi-modal</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 82.0</span><span>⭐ 28,296</span></div>
+            <div class="links"><a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="6">
+          <div class="card-top">
+            <span class="rank">#6</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +313 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/hatchet-dev/hatchet" target="_blank" rel="noopener">hatchet</a></h2>
+          <div class="repo">hatchet-dev/hatchet</div>
+          <p class="features">🪓 An orchestration engine for background tasks, AI agents, and durable workflows</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">9,054</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">615</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Go</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">MIT</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">concurrency</span><span class="tag">dag</span><span class="tag">distributed</span><span class="tag">distributed-systems</span><span class="tag">durable-execution</span><span class="tag">event-driven</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 93.5</span><span>⭐ 9,054</span></div>
+            <div class="links"><a href="https://github.com/hatchet-dev/hatchet" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://hatchet.run" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="7">
+          <div class="card-top">
+            <span class="rank">#7</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +244 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">unsloth</a></h2>
+          <div class="repo">unslothai/unsloth</div>
+          <p class="features">Run and train LLMs and diffusion models locally.</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">86,504</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">8,120</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Python</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">Apache-2.0</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">agent</span><span class="tag">ai</span><span class="tag">chatgpt</span><span class="tag">deepseek</span><span class="tag">fine-tuning</span><span class="tag">gemma</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 93.2</span><span>⭐ 86,504</span></div>
+            <div class="links"><a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://unsloth.ai" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="8">
+          <div class="card-top">
+            <span class="rank">#8</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +225 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/huggingface/speech-to-speech" target="_blank" rel="noopener">speech-to-speech</a></h2>
+          <div class="repo">huggingface/speech-to-speech</div>
+          <p class="features">Build voice agents with open-source models</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">14,637</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">1,803</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Python</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">Apache-2.0</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2026-12-26</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">ai</span><span class="tag">assistant</span><span class="tag">language-model</span><span class="tag">machine-learning</span><span class="tag">python</span><span class="tag">speech</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 84.7</span><span>⭐ 14,637</span></div>
+            <div class="links"><a href="https://github.com/huggingface/speech-to-speech" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="9">
+          <div class="card-top">
+            <span class="rank">#9</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +168 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank" rel="noopener">ladybird</a></h2>
+          <div class="repo">LadybirdBrowser/ladybird</div>
+          <p class="features">Truly independent web browser</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">73,538</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">3,561</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Rust</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">BSD-2-Clause</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">browser</span><span class="tag">browser-engine</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 82.2</span><span>⭐ 73,538</span></div>
+            <div class="links"><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://ladybird.org" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="10">
+          <div class="card-top">
+            <span class="rank">#10</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +160 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/google/osv-scanner" target="_blank" rel="noopener">osv-scanner</a></h2>
+          <div class="repo">google/osv-scanner</div>
+          <p class="features">Vulnerability scanner written in Go which uses the data provided by https://osv.dev</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">12,535</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">972</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Go</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">Apache-2.0</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">osv</span><span class="tag">osv-scanner</span><span class="tag">osv-schema</span><span class="tag">scanner</span><span class="tag">security-audit</span><span class="tag">security-tools</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 86.0</span><span>⭐ 12,535</span></div>
+            <div class="links"><a href="https://github.com/google/osv-scanner" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://google.github.io/osv-scanner/" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="11">
+          <div class="card-top">
+            <span class="rank">#11</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +160 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/t8y2/motty" target="_blank" rel="noopener">motty</a></h2>
+          <div class="repo">t8y2/motty</div>
+          <p class="features">SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">6,815</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">621</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Go</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">Apache-2.0</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">ai-assistant</span><span class="tag">docker</span><span class="tag">golang</span><span class="tag">homelab</span><span class="tag">nas</span><span class="tag">native</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 85.5</span><span>⭐ 6,815</span></div>
+            <div class="links"><a href="https://github.com/t8y2/motty" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://motty.page" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="12">
+          <div class="card-top">
+            <span class="rank">#12</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +153 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/NVIDIA/SkillEvaluator" target="_blank" rel="noopener">SkillEvaluator</a></h2>
+          <div class="repo">NVIDIA/SkillEvaluator</div>
+          <p class="features">Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks…</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">5,683</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">503</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Python</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">Apache-2.0</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">agent-evaluation</span><span class="tag">agent-plugins</span><span class="tag">agent-security</span><span class="tag">agent-skills</span><span class="tag">agentic-ai</span><span class="tag">ai-agents</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 89.3</span><span>⭐ 5,683</span></div>
+            <div class="links"><a href="https://github.com/NVIDIA/SkillEvaluator" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://docs.nvidia.com/skills/skillevaluator/" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="13">
+          <div class="card-top">
+            <span class="rank">#13</span>
+            <span class="cat">🔥 Trending</span>
+            <span class="growth">🔥 +37 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener">llmfit</a></h2>
+          <div class="repo">AlexsJones/llmfit</div>
+          <p class="features">Hundreds of models &amp; providers.</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">42,385</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">2,809</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Rust</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">MIT</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2027-01-01</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">gguf</span><span class="tag">llm</span><span class="tag">localai</span><span class="tag">mlx</span><span class="tag">skill</span><span class="tag">unsloth</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 75.5</span><span>⭐ 42,385</span></div>
+            <div class="links"><a href="https://github.com/AlexsJones/llmfit" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="14">
+          <div class="card-top">
+            <span class="rank">#14</span>
+            <span class="cat">🤖 AI/LLM</span>
+            <span class="growth">🔥 +0 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/arkady7173/google-genkit" target="_blank" rel="noopener">google-genkit</a></h2>
+          <div class="repo">arkady7173/google-genkit</div>
+          <p class="features">Google Genkit is an open source AI framework for building generative app flows.</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">655</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">0</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Rust</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">未标注</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2026-12-31</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">agents</span><span class="tag">alternative-to-google-genkit</span><span class="tag">beginner-google-genkit</span><span class="tag">embedders</span><span class="tag">genkit</span><span class="tag">genkit-plugin</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；未标注开源许可证，商用/二次分发前请确认授权；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 62.0</span><span>⭐ 655</span></div>
+            <div class="links"><a href="https://github.com/arkady7173/google-genkit" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://arkady7173.github.io/google-genkit/" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+        <article class="card" id="15">
+          <div class="card-top">
+            <span class="rank">#15</span>
+            <span class="cat">🤖 AI/LLM</span>
+            <span class="growth">🔥 +0 今日新增</span>
+          </div>
+          <h2><a href="https://github.com/Andrea-ellis1991/llamaindex" target="_blank" rel="noopener">llamaindex</a></h2>
+          <div class="repo">Andrea-ellis1991/llamaindex</div>
+          <p class="features">Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows.</p>
+          <div class="grid">
+            <div class="cell"><span class="k">⭐ 累计星标</span><span class="v big">667</span></div>
+            <div class="cell"><span class="k">🍴 Fork</span><span class="v big">0</span></div>
+            <div class="cell"><span class="k">🛠️ 语言</span><span class="v">Rust</span></div>
+            <div class="cell"><span class="k">📄 许可证</span><span class="v">未标注</span></div>
+            <div class="cell"><span class="k">🕒 最近更新</span><span class="v">2026-12-31</span></div>
+            <div class="cell"><span class="k">📦 来源</span><span class="v">Trending 榜</span></div>
+            <div class="cell full"><span class="k">🏷️ 主题</span><span class="v"><span class="tag">chatbot</span><span class="tag">course</span><span class="tag">gpt-3</span><span class="tag">langchain</span><span class="tag">llamaindex</span><span class="tag">llamaindex-comparison</span></span></div>
+            <div class="cell full"><span class="k">⚠️ 提示</span><span class="v">近 30 天有提交，维护活跃；未标注开源许可证，商用/二次分发前请确认授权；热度来自 Trending，选型请结合文档与实际测试</span></div>
+          </div>
+          <div class="foot">
+            <div class="metrics"><span>热度分 60.0</span><span>⭐ 667</span></div>
+            <div class="links"><a href="https://github.com/Andrea-ellis1991/llamaindex" target="_blank" rel="noopener">GitHub ↗</a><a class="home" href="https://andrea-ellis1991.github.io/llamaindex/" target="_blank" rel="noopener">官网 ↗</a></div>
+          </div>
+        </article>
+<footer>本榜由「GitHub 监测助手·程序员版」自动生成 · 同一项目 14 天内不重复上榜<br>热度数据实时变化 · Not affiliated with GitHub</footer>
+</div></body></html>
